@@ -2,6 +2,7 @@ import Flowers from "../../assets/images/imageP.png";
 import Blum from "../../assets/images/imageR.png";
 import BigFlower from "../../assets/images/imageB.png";
 import styles from "./hero.module.css";
+import ForwardWhite from "../../assets/icons/forwardWhite.svg";
 export default function Hero() {
   return (
     <section className={styles.hero}>
@@ -14,7 +15,9 @@ export default function Hero() {
           </p>
           <div className={styles.buttonsContainer}>
             <button className={styles.shopButton}>Shop Now</button>
-            <button className={styles.exploreButton}>Explore plants</button>
+            <button className={styles.exploreButton}>
+              Explore plants <img src={ForwardWhite} alt="Forward" />
+            </button>
           </div>
         </div>
 

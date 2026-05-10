@@ -3,7 +3,7 @@ import styles from "./header.module.css";
 import Cart from "../../assets/icons/cart.svg";
 import User from "../../assets/icons/user.svg";
 import Search from "../../assets/icons/search.svg";
-import Logo from "../../assets/icons/Logo.svg";
+import Logo from "../../assets/icons/logo.svg";
 
 export default function Header() {
   return (

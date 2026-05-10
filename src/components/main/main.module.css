@@ -30,6 +30,20 @@
   justify-content: center;
   gap: 24px;
   margin-bottom: 97px;
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.flowerImage {
+  width: 270px;
+  height: 404px;
+
+  object-fit: cover;
+
+  display: block;
 }
 
 .plantStands {
@@ -50,6 +64,9 @@
 }
 
 .plantPots button {
+  display: flex;
+  align-items: center;
+  gap: 16px;
   border: none;
   background-color: transparent;
   color: #004f44;

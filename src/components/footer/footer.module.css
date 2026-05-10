@@ -1,7 +1,48 @@
 .footer {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   align-items: center;
+  width: 1440px;
+  padding: 0 20px;
+}
+
+/* MAP CONTAINER */
+.mapWrapper {
+  position: relative;
   width: 100%;
-  min-height: 948px;
+  height: 320px;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* FULL SQUARE CARD ON MAP */
+.placeCard {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  width: 260px;
+
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.title {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #0a1e1b;
+}
+
+.text {
+  font-size: 13px;
+  color: #0a1e1b;
+  line-height: 1.4;
+  margin: 0 0 6px 0;
 }

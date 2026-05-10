@@ -58,12 +58,16 @@
   font-size: 16px;
   color: white;
   background-color: transparent;
+  gap: 16px;
+  display: flex;
+  align-items: center;
   border: none;
   padding: 19px 41px;
   cursor: pointer;
 }
 
 .buttonsContainer {
+  display: flex;
   gap: 43px;
 }
 
@@ -73,16 +77,12 @@
 }
 .bigFlower::after {
   content: "";
-
   position: absolute;
   left: 0;
   bottom: 0;
-
   width: 100%;
   height: 50%;
-
   background: linear-gradient(180deg, rgba(35, 74, 69, 0) 0%, #234a45 100%);
-
   z-index: 1;
 }
 
