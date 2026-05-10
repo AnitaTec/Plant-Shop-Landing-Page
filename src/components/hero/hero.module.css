@@ -1,0 +1,113 @@
+.hero {
+  background-color: #004f44;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: 890px;
+  display: flex;
+  align-items: center;
+  gap: 113px;
+}
+.hero h1 {
+  font-size: 64px;
+  color: #eff7f5;
+  margin-bottom: 32px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #eff7f5;
+  margin-bottom: 32px;
+}
+
+.Smalflowers {
+  display: flex;
+  flex-direction: column;
+}
+.images {
+  display: flex;
+  gap: 4px;
+}
+.imageWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+
+  background: #004f44;
+  color: white;
+  font-size: 12px;
+  padding: 7px 15px;
+}
+.shopButton {
+  font-size: 16px;
+  background-color: white;
+  color: #004f44;
+  border: none;
+  padding: 19px 41px;
+}
+
+.exploreButton {
+  font-size: 16px;
+  color: white;
+  background-color: transparent;
+  border: none;
+  padding: 19px 41px;
+  cursor: pointer;
+}
+
+.buttonsContainer {
+  gap: 43px;
+}
+
+.bigFlower {
+  position: relative;
+  overflow: hidden;
+}
+.bigFlower::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 50%;
+
+  background: linear-gradient(180deg, rgba(35, 74, 69, 0) 0%, #234a45 100%);
+
+  z-index: 1;
+}
+
+.description {
+  position: absolute;
+  left: 30px;
+  bottom: 30px;
+
+  color: #eff7f5;
+  z-index: 2;
+}
+.description h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+.description p {
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.shoButton {
+  font-size: 14px;
+  background-color: white;
+  color: #004f44;
+  border: none;
+  padding: 17px 115px;
+  cursor: pointer;
+}

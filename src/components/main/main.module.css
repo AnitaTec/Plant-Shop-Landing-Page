@@ -1,0 +1,58 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: 1445px;
+  display: flex;
+  flex-direction: column;
+}
+
+.arrivalsHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 67px;
+}
+
+.arrivalsHeader h2 {
+  font-size: 30px;
+  color: #004f44;
+}
+.arrivalsHeader button {
+  border: none;
+  background-color: transparent;
+  color: #004f44;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.flowers {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 97px;
+}
+
+.plantStands {
+  background-color: #f3fffc;
+  margin-bottom: 37px;
+}
+
+.plantStands h2 {
+  font-size: 40px;
+  color: #004f44;
+}
+
+.plantPots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.plantPots button {
+  border: none;
+  background-color: transparent;
+  color: #004f44;
+  font-size: 24px;
+  cursor: pointer;
+}

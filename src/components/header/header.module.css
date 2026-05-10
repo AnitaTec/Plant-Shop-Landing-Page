@@ -1,0 +1,43 @@
+.header {
+  background-color: #004f44;
+}
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+
+  height: 150px;
+
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  list-style: none;
+  color: white;
+}
+
+.logo {
+  display: block;
+}
+
+.optionsContainer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+
+  cursor: pointer;
+}
